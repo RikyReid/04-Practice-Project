@@ -1,0 +1,13 @@
+name: Issue Management
+on: issues
+jobs:
+  - manage-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+      - name: Handle issue event
+        run: |
+          echo "Issue event triggered: ${{ github.event.action }}"
+          echo "Issue title: ${{ github.event.issue.title }}"
+          echo "Issue body: ${{ github.event.issue.body }}"
