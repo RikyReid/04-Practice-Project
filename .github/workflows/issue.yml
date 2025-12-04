@@ -1,7 +1,7 @@
 name: Issue Management
 on: issues
 jobs:
-  - manage-issue:
+  manage-issue:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
